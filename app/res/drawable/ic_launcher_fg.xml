@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- left half: solid subject -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,31 A23,23 0 0 0 54,77 Z" />
+    <!-- right half: only an outline, as if peeled away -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:pathData="M54,31 A23,23 0 0 1 54,77" />
+</vector>

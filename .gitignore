@@ -1,0 +1,5 @@
+build/
+IconPeel.apk
+IconPeel.apk.idsig
+iconpeel.keystore
+*.idsig
